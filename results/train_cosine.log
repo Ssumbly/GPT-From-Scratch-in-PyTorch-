@@ -1,0 +1,12 @@
+corpus 1,115,394 chars | vocab 65 | train 1,003,854 / val 111,540 tokens | device cpu
+parameters: 818,048
+iter     0 | train 4.2282 | val 4.2257 | ppl 68.42 | lr 6.00e-05 | 37.6s
+iter   200 | train 2.3074 | val 2.3374 | ppl 10.35 | lr 2.89e-03 | 272.7s
+iter   400 | train 1.9563 | val 2.0561 | ppl 7.82 | lr 2.43e-03 | 503.0s
+iter   600 | train 1.7410 | val 1.8822 | ppl 6.57 | lr 1.74e-03 | 728.9s
+iter   800 | train 1.6271 | val 1.7865 | ppl 5.97 | lr 1.03e-03 | 946.1s
+iter  1000 | train 1.5278 | val 1.7129 | ppl 5.55 | lr 4.97e-04 | 1160.8s
+iter  1200 | train 1.4852 | val 1.6733 | ppl 5.33 | lr 3.00e-04 | 1373.3s
+best val loss 1.6733 (ppl 5.33)
+checkpoint -> /home/hatch/workspace/projects/mini-gpt-from-scratch/checkpoints/best_cosine_lr.pt
+metrics -> /home/hatch/workspace/projects/mini-gpt-from-scratch/results/metrics_cosine_lr.json
