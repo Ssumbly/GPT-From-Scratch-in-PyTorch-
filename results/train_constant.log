@@ -1,0 +1,11 @@
+corpus 1,115,394 chars | vocab 65 | train 1,003,854 / val 111,540 tokens | device cpu
+parameters: 818,048
+iter     0 | train 4.2282 | val 4.2257 | ppl 68.42 | lr 3.00e-03 | 31.7s
+iter   100 | train 2.7498 | val 2.7448 | ppl 15.56 | lr 3.00e-03 | 158.4s
+iter   200 | train 2.5455 | val 2.5534 | ppl 12.85 | lr 3.00e-03 | 278.5s
+iter   300 | train 2.4401 | val 2.4431 | ppl 11.51 | lr 3.00e-03 | 396.0s
+iter   400 | train 2.2900 | val 2.3314 | ppl 10.29 | lr 3.00e-03 | 518.2s
+iter   500 | train 2.2067 | val 2.2442 | ppl 9.43 | lr 3.00e-03 | 638.2s
+best val loss 2.2442 (ppl 9.43)
+checkpoint -> /home/hatch/workspace/projects/mini-gpt-from-scratch/checkpoints/best_constant_lr.pt
+metrics -> /home/hatch/workspace/projects/mini-gpt-from-scratch/results/metrics_constant_lr.json
