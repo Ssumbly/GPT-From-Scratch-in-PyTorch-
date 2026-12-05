@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Corpus is ~1.1 MB and re-downloadable: python data/prepare_data.py
+data/input.txt
+
+# Checkpoints: the best cosine checkpoint (3.6 MB) is intentionally kept in
+# git so the repo works out of the box; other runs' checkpoints are ignored.
+checkpoints/*
+!checkpoints/best_cosine_lr.pt
